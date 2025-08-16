@@ -20,6 +20,7 @@
 * `refactor` changes the implementation of a feature without changing any observable side-effects (including bugs)
 * `perf` improves the performance of a feature
 * `test` changes tests or the testing framework
+* `revert` reverts previous commits; include reverted commit SHA-1 values
 
 * [@commitlint/config-conventional](https://github.com/conventional-changelog/commitlint/tree/master/%40commitlint/config-conventional) 
 * based on the [Angular convention](https://github.com/angular/angular/blob/22b96b9/CONTRIBUTING.md#-commit-message-guidelines)
